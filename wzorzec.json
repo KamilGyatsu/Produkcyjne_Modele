@@ -1,7 +1,8 @@
-{
+[
+  {
   "dokument": "umowa_najmu",
   "plik": "UMOWA_NAJMU_LOKALU_UŻYTKOWEGO.txt",
-  "autor_listy": "wersja robocza jednej osoby – do uzgodnienia z drugim członkiem zespołu",
+  "autor_listy": "Wiktor",
   "liczba_zapisow": 10,
   "zapisy": [
     {
@@ -75,4 +76,83 @@
       "kluczowe_fakty": ["zwrot w 14 dni", "podwójna wysokość", "5% za dzień", "limit 1 czynsz", "10% za dzień", "limit 2 czynsze", "10% przy rozwiązaniu", "odszkodowanie uzupełniające"]
     }
   ]
-}
+  },
+  {
+  "dokument": "regulamin_uslug_telekomunikacyjnych",
+  "plik": "Regulamin świadczenia Usług Telekom.txt",
+  "autor_listy": "Kamil",
+  "liczba_zapisow": 10,
+  "zapisy": [
+    {
+      "id": "R1",
+      "tytul": "Strony i przedmiot regulaminu",
+      "paragraf": "§ 1",
+      "tresc": "Regulamin określa zasady świadczenia Usług Telekomunikacyjnych dla Abonentów przez P4 Sp. z o.o. z siedzibą w Warszawie przy ul. Taśmowej 7 (KRS 0000217207, NIP 951-21-20-077, kapitał zakładowy 48 456 500,00 PLN), wpisaną do rejestru przedsiębiorców telekomunikacyjnych pod numerem 92.",
+      "kluczowe_fakty": ["P4 Sp. z o.o.", "ul. Taśmowa 7 Warszawa", "KRS 0000217207", "NIP 951-21-20-077", "kapitał 48 456 500,00 PLN", "nr wpisu 92"]
+    },
+    {
+      "id": "R2",
+      "tytul": "Forma zawarcia umowy, aktywacja i odstąpienie konsumenta",
+      "paragraf": "§ 3 ust. 2, 6, 9",
+      "tresc": "Umowa zawierana jest w formie pisemnej pod rygorem nieważności. Operator uruchamia usługi (aktywuje Kartę SIM/USIM) w ciągu maksymalnie 10 Dni Roboczych od zawarcia Umowy. Konsument zawierający Umowę na odległość lub poza lokalem przedsiębiorstwa może od niej odstąpić bez podania przyczyn w ciągu 10 dni, a otrzymany sprzęt (w tym Telefon) musi zwrócić nie później niż w 14 dni od odstąpienia.",
+      "kluczowe_fakty": ["forma pisemna pod rygorem nieważności", "aktywacja max 10 Dni Roboczych", "odstąpienie konsumenta 10 dni", "bez podania przyczyn", "zwrot Telefonu do 14 dni"]
+    },
+    {
+      "id": "R3",
+      "tytul": "Kaucja i Limit Kredytowy",
+      "paragraf": "§ 7 ust. 1, 5, 7, 9",
+      "tresc": "Operator może uzależnić zawarcie lub wykonywanie Umowy od wpłaty Kaucji, która jest zdeponowana na nieoprocentowanym rachunku i nie stanowi zaliczki. Operator może potrącić z niej wymagalne wierzytelności, a Abonent musi ją uzupełnić w ciągu 7 dni od pisemnego wezwania. Po przekroczeniu Limitu Kredytowego Operator może zablokować inicjowanie usług do czasu złożenia Kaucji.",
+      "kluczowe_fakty": ["Kaucja", "rachunek nieoprocentowany", "potrącenie wierzytelności", "uzupełnienie w 7 dni", "Limit Kredytowy", "blokada inicjowania usług"]
+    },
+    {
+      "id": "R4",
+      "tytul": "Odpowiedzialność Operatora i kary umowne za przerwy",
+      "paragraf": "§ 9 ust. 4, 5, 8, 9",
+      "tresc": "Operator odpowiada za szkodę poniesioną przez Abonenta z wyłączeniem utraconych korzyści. Za przerwę w świadczeniu wszystkich usług dłuższą niż 24 godziny przysługuje kara umowna w wysokości 1/30 średniej opłaty miesięcznej za każde kolejne rozpoczęte 24 godziny. Kara wypłacana jest w ciągu 14 dni od uznania reklamacji, kary nie podlegają kumulacji, a roszczenie wygasa po 12 miesiącach (z limitem przerwy do 12 miesięcy).",
+      "kluczowe_fakty": ["wyłączenie utraconych korzyści", "przerwa powyżej 24h", "kara 1/30 średniej opłaty", "wypłata w 14 dni", "brak kumulacji", "limit 12 miesięcy"]
+    },
+    {
+      "id": "R5",
+      "tytul": "Utrata lub kradzież Karty SIM/USIM",
+      "paragraf": "§ 10 ust. 3, 4, 5, 8, 9",
+      "tresc": "Abonent musi niezwłocznie telefonicznie zgłosić do OK utratę lub kradzież Karty SIM/USIM, po czym Operator ją blokuje, nie przerywając naliczania Abonamentu. Fakt ten należy potwierdzić pisemnie w ciągu 5 Dni Roboczych (przy kradzieży z dowodem zgłoszenia na policję). Do momentu zablokowania za opłaty odpowiada wyłącznie Abonent. Brak wniosku o wymianę karty w ciągu 7 dni pozwala Operatorowi na natychmiastowe rozwiązanie umowy.",
+      "kluczowe_fakty": ["niezwłoczne zgłoszenie do OK", "naliczanie Abonamentu trwa", "pisemne potwierdzenie 5 Dni Roboczych", "odpowiedzialność do zablokowania", "wymiana karty w 7 dni"]
+    },
+    {
+      "id": "R6",
+      "tytul": "Rachunek Telekomunikacyjny i płatności",
+      "paragraf": "§ 12 ust. 5, § 13 ust. 1, 2, 3, 5",
+      "tresc": "Należności z Rachunku Telekomunikacyjnego płatne są w ciągu 14 dni od daty jego wystawienia, a dniem zapłaty jest dzień uznania rachunku bankowego Operatora. Niedostarczenie rachunku nie zwalnia z terminowej zapłaty. Za opóźnienie naliczane są odsetki ustawowe, a opóźnienie przekraczające 14 dni uprawnia Operatora do ograniczenia lub zawieszenia świadczenia usług.",
+      "kluczowe_fakty": ["termin płatności 14 dni", "dzień uznania rachunku", "brak rachunku nie zwalnia z zapłaty", "odsetki ustawowe", "zawieszenie usług po 14 dniach opóźnienia"]
+    },
+    {
+      "id": "R7",
+      "tytul": "Postępowanie reklamacyjne",
+      "paragraf": "§ 14 ust. 6, 7, 8, 10",
+      "tresc": "Reklamację można złożyć w ciągu 12 miesięcy od zakończenia Okresu Rozliczeniowego z przerwą lub od doręczenia błędnego rachunku. Do czasu rozpatrzenia reklamacji obowiązek zapłaty kwestionowanej kwoty jest zawieszony. Operator odpowiada pisemnie w ciągu 30 dni – brak odpowiedzi oznacza uznanie reklamacji. Dochodzenie roszczeń w sądzie lub mediacji wymaga uprzedniego wyczerpania drogi reklamacyjnej.",
+      "kluczowe_fakty": ["termin reklamacji 12 miesięcy", "zawieszenie kwestionowanej kwoty", "odpowiedź pisemna w 30 dni", "brak odpowiedzi = uznanie", "wyczerpanie drogi reklamacyjnej"]
+    },
+    {
+      "id": "R8",
+      "tytul": "Czas obowiązywania i wypowiedzenie Umowy",
+      "paragraf": "§ 16 ust. 1, 5, 7, 9",
+      "tresc": "Umowa na czas określony przekształca się po jego upływie w umowę na czas nieokreślony, chyba że Abonent zawiadomi Operatora na piśmie na 30 dni przed końcem okresu. Okres wypowiedzenia wynosi 30 dni, licząc od pierwszego dnia kolejnego Okresu Rozliczeniowego. Wypowiedzenie wymaga formy pisemnej pod rygorem nieważności i wskazania Numeru MSISDN; w okresie wypowiedzenia naliczane są opłaty.",
+      "kluczowe_fakty": ["automatyczne przejście na czas nieokreślony", "zawiadomienie 30 dni przed końcem", "wypowiedzenie 30 dni", "forma pisemna pod rygorem nieważności", "Numer MSISDN", "opłaty w okresie wypowiedzenia"]
+    },
+    {
+      "id": "R9",
+      "tytul": "Rozwiązanie natychmiastowe, opłata specjalna i zwrot ulgi",
+      "paragraf": "§ 16 ust. 11, 12, 13",
+      "tresc": "Operator może rozwiązać Umowę ze skutkiem natychmiastowym bez odszkodowania m.in. za nieuregulowanie rachunków, podanie nieprawdziwych danych lub komercyjne udostępnianie usług osobom trzecim bez zgody. Za wybrane naruszenia przysługuje opłata specjalna z prawem do odszkodowania uzupełniającego. Przy wcześniejszym rozwiązaniu umowy terminowej z winy Abonenta Operator może żądać kary umownej do wysokości przyznanej ulgi, pomniejszonej proporcjonalnie.",
+      "kluczowe_fakty": ["rozwiązanie natychmiastowe", "bez odszkodowania", "opłata specjalna", "odszkodowanie uzupełniające", "kara umowna za ulgę", "pomniejszenie proporcjonalne"]
+    },
+    {
+      "id": "R10",
+      "tytul": "Zmiany Regulaminu, aktualizacja danych i właściwość sądu",
+      "paragraf": "§ 18 ust. 2, 3, 5, 7, 8",
+      "tresc": "Operator powiadamia o zmianach Regulaminu z co najmniej miesięcznym wyprzedzeniem. W razie braku akceptacji Abonent może wypowiedzieć umowę bez obowiązku zwrotu ulgi (chyba że zmiana wynika bezpośrednio z przepisów prawa). Abonent musi zgłaszać zmiany swoich danych na piśmie w ciągu 7 dni, a korespondencję na ostatni podany adres uznaje się za doręczoną. Sądem właściwym dla sporów jest sąd właściwy dla siedziby Operatora.",
+      "kluczowe_fakty": ["powiadomienie min. 1 miesiąc", "wypowiedzenie bez zwrotu ulgi", "wyjątek zmiana prawa", "aktualizacja danych 7 dni", "fikcja doręczenia", "sąd siedziby Operatora"]
+    }
+  ]
+  }
+]
