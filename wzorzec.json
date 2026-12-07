@@ -1,0 +1,78 @@
+{
+  "dokument": "umowa_najmu",
+  "plik": "UMOWA_NAJMU_LOKALU_UŻYTKOWEGO.txt",
+  "autor_listy": "wersja robocza jednej osoby – do uzgodnienia z drugim członkiem zespołu",
+  "liczba_zapisow": 10,
+  "zapisy": [
+    {
+      "id": "N1",
+      "tytul": "Strony i przedmiot najmu",
+      "paragraf": "§ 1 ust. 1–2, wstęp",
+      "tresc": "Gmina Miasto Zakopane wynajmuje, po pisemnym przetargu nieograniczonym, lokal użytkowy nr C o powierzchni 135,60 m2 w budynku przy ul. Aleja 3 Maja 5 w Zakopanem, z przeznaczeniem na działalność handlowo-usługową.",
+      "kluczowe_fakty": ["Gmina Miasto Zakopane", "lokal nr C", "135,60 m2", "Aleja 3 Maja 5", "przetarg", "handlowo-usługowa"]
+    },
+    {
+      "id": "N2",
+      "tytul": "Zakaz podnajmu i oddania lokalu osobie trzeciej",
+      "paragraf": "§ 2 ust. 7",
+      "tresc": "Najemca nie może oddać lokalu ani jego części osobie trzeciej (podnajem, bezpłatne używanie ani inny tytuł) bez uprzedniej pisemnej zgody Wynajmującego, pod rygorem nieważności.",
+      "kluczowe_fakty": ["podnajem", "osoba trzecia", "pisemna zgoda", "rygor nieważności"]
+    },
+    {
+      "id": "N3",
+      "tytul": "Zakazane rodzaje działalności",
+      "paragraf": "§ 2 ust. 6 i 9",
+      "tresc": "Lokal może być używany wyłącznie do działalności wskazanej w umowie. Zakazana jest m.in. sprzedaż artykułów spożywczych i alkoholu, gastronomia, rozrywka, gry hazardowe, towary erotyczne oraz działalność prowadzona w nocy i w dni świąteczne.",
+      "kluczowe_fakty": ["spożywcze", "alkohol", "gastronomia", "rozrywka", "hazard", "erotyczne", "godziny nocne", "dni świąteczne"]
+    },
+    {
+      "id": "N4",
+      "tytul": "Adaptacja na koszt Najemcy bez zwrotu nakładów",
+      "paragraf": "§ 3 ust. 1–4, § 5 ust. 7",
+      "tresc": "Najemca adaptuje i wyposaża lokal na własny koszt, w uzgodnieniu z Wynajmującym i za jego pisemną akceptacją zmian. Po zakończeniu umowy, niezależnie od przyczyny, nakłady nie są zwracane i nie przysługuje za nie wynagrodzenie.",
+      "kluczowe_fakty": ["koszt Najemcy", "brak zwrotu nakładów", "pisemna akceptacja", "niezależnie od przyczyny"]
+    },
+    {
+      "id": "N5",
+      "tytul": "Czynsz, termin płatności, obniżka i waloryzacja",
+      "paragraf": "§ 6 ust. 1, 2, 8",
+      "tresc": "Miesięczny czynsz netto plus 23% VAT jest płatny z góry do 15. dnia miesiąca (za grudzień 2026 do 30 grudnia 2026). Do wskazanej daty czynsz jest obniżony o 50% na czas wykończenia lokalu. Czynsz jest corocznie waloryzowany od stycznia o wskaźnik cen GUS, tylko przy jego wzroście i bez aneksu; pierwsza waloryzacja w 2028 r.",
+      "kluczowe_fakty": ["23% VAT", "do 15. dnia miesiąca", "z góry", "obniżka 50%", "waloryzacja GUS", "bez aneksu", "2028"]
+    },
+    {
+      "id": "N6",
+      "tytul": "Media, podatek i odpady",
+      "paragraf": "§ 6 ust. 3–7, § 6 ust. 9",
+      "tresc": "Ogrzewanie, woda i ścieki Najemca opłaca zaliczkami u Zarządcy do 15. dnia miesiąca, z rozliczeniem rocznym w I kwartale następnego roku (woda według podlicznika). Prąd i usługi telekomunikacyjne opłaca na podstawie własnych umów z dostawcami. Najemca płaci podatek od nieruchomości, w ciągu 7 dni składa deklarację odpadową i ponosi wszystkie inne opłaty związane z najmem.",
+      "kluczowe_fakty": ["zaliczki u Zarządcy", "15. dnia", "rozliczenie roczne", "podlicznik wody", "prąd bezpośrednio", "podatek od nieruchomości", "deklaracja odpadowa 7 dni"]
+    },
+    {
+      "id": "N7",
+      "tytul": "Kaucja",
+      "paragraf": "§ 7 ust. 1–5",
+      "tresc": "Najemca wpłaca kaucję równą dwumiesięcznemu czynszowi brutto. Wadium z przetargu zalicza się na kaucję, a brakującą różnicę trzeba dopłacić w 7 dni. Wynajmujący może pokrywać z kaucji swoje roszczenia, a Najemca musi ją uzupełnić w 7 dni. Kaucja wraca w ciągu miesiąca od rozliczenia po oddaniu lokalu.",
+      "kluczowe_fakty": ["2 miesięczne czynsze brutto", "wadium zaliczone", "dopłata 7 dni", "uzupełnienie 7 dni", "zwrot w ciągu miesiąca"]
+    },
+    {
+      "id": "N8",
+      "tytul": "Rozwiązanie i wypowiedzenie umowy",
+      "paragraf": "§ 5 ust. 1, 3, 4, 5, 8",
+      "tresc": "Umowa jest zawarta na czas określony. Za naruszenia Wynajmujący może ją rozwiązać ze skutkiem natychmiastowym po pisemnym wezwaniu z terminem co najmniej 14 dni. Bez wezwania może to zrobić przy: adaptacji bez zgody, zaległości za dwa pełne okresy płatności, podnajmie bez zgody lub zakazanej działalności. Każda ze stron może wypowiedzieć umowę z 3-miesięcznym okresem na koniec miesiąca, ale tylko z ważnego interesu.",
+      "kluczowe_fakty": ["czas określony", "wezwanie min. 14 dni", "natychmiastowe", "dwa pełne okresy płatności", "3 miesiące wypowiedzenia", "ważny interes"]
+    },
+    {
+      "id": "N9",
+      "tytul": "Akt notarialny o poddaniu się egzekucji",
+      "paragraf": "§ 5 ust. 9–11",
+      "tresc": "W ciągu 14 dni od zawarcia umowy Najemca składa, na swój koszt, notarialne oświadczenie o poddaniu się egzekucji (art. 777 § 1 pkt 4 i 5 k.p.c.) co do wydania lokalu i zapłaty do kwoty 24 miesięcznych czynszów brutto. Jeśli go nie dostarczy, Wynajmujący może wypowiedzieć umowę w ciągu 7 dni.",
+      "kluczowe_fakty": ["art. 777 k.p.c.", "akt notarialny", "14 dni", "24 czynsze brutto", "koszt Najemcy", "wypowiedzenie w 7 dni"]
+    },
+    {
+      "id": "N10",
+      "tytul": "Zwrot lokalu i kary umowne",
+      "paragraf": "§ 5 ust. 6–7, § 8 ust. 1–2",
+      "tresc": "Po zakończeniu umowy lokal trzeba oddać w 14 dni. Za każdy dzień bezumownego korzystania Najemca płaci podwójny czynsz i opłaty. Kary umowne wynoszą: 5% czynszu netto za dzień opóźnienia w obowiązku niepieniężnym (łącznie najwyżej 1 czynsz), 10% za dzień opóźnienia w zwrocie lokalu (najwyżej 2 czynsze) oraz 10% przy rozwiązaniu umowy z winy Najemcy. Wynajmujący może dochodzić odszkodowania ponad kary.",
+      "kluczowe_fakty": ["zwrot w 14 dni", "podwójna wysokość", "5% za dzień", "limit 1 czynsz", "10% za dzień", "limit 2 czynsze", "10% przy rozwiązaniu", "odszkodowanie uzupełniające"]
+    }
+  ]
+}
