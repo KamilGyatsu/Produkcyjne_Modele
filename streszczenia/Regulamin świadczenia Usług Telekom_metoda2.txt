@@ -1,0 +1,12 @@
+1. Abonent zobowiązany jest do terminowego uiszczania opłat za wykonane usługi i przestrzegania postanowień Regulaminu i Umowy (§ 3.1).
+2. Umowa zawierana jest w formie pisemnej, pod rygorem nieważności, a jej zmiany wymagają również formy pisemnej (§ 3.2).
+3. Operator zobowiązuje się do świadczenia usług zgodnie z Umową i Regulaminem, zaś Abonent zobowiązuje się do terminowego uiszczania opłat za wykonane usługi (§ 3.1).
+4. Operator zobowiązany jest rozpocząć świadczenie Usług Telekomunikacyjnych w czasie nie dłuższym niż 10 Dni Roboczych od zawarcia Umowy, a Abonentowi przysługuje prawo odstąpienia od Umowy lub żądania zwrotu Kaucji (§ 3.6).
+5. Operator zobowiązany jest wydać do używania Abonenta Kartę SIM/USIM i przyznać Numer MSISDN, a Abonentowi podać aktualne dane niezbędne do zawarcia Umowy oraz okaże ważne oryginały lub poświadczone notarialnie kopie dokumentów wymaganych (§ 3.7).
+6. Operator ma prawo odmowy zawarcia Umowy lub odstąpienia od Umowy w terminie 10 dni od daty jej zawarcia, z przyczyn technicznych lub niespełnienia warunków wynikających z Regulaminu (§ 5).
+7. Abonent zobowiązany jest do uiszczania należności wynikającej z Rachunku Telekomunikacyjnego na wskazany przez Operatora rachunek bankowy w terminie do 14 dni od daty jego wystawienia, przy czym Operator może określić dłuższy termin płatności (§ 13).
+8. Zaopóźnienie w zapłacie Rachunku Telekomunikacyjnego przysługuje Operatorowi prawo do naliczenia odsetek ustawowych za każdy dzień opóźnienia, a także ograniczenia lub zawieszenia świadczenia usług (§ 13).
+9. Abonent ma prawo żądać szczegółowego wykazu świadczonych na rzecz Abonenta Usług Telekomunikacyjnych w określonym przez niego Okresie Rozliczeniowym, z wyszczególnieniem zrealizowanych połączeń (§ 12).
+10. Operator ma prawo do uwzględnienia na bieżącym Rachunku Telekomunikacyjnym opłat za wykonane Usługi Telekomunikacyjne w poprzednich Okresach Rozliczeniowych, które nie zostały uwzględnione w Rachunkach Telekomunikacyjnych za poprzednie Okresy rozliczeniowe (§ 12).
+11. Operator gwarantuje przestrzeganie tajemnicy telekomunikacyjnej z wyjątkiem przypadków, gdy ujawnienie informacji objętych tajemnicą telekomunikacyjną jest dozwolone na podstawie przepisów prawa (§ 17).
+12. Operator ma prawo żądać odszkodowania przenoszącego wysokość kary umownej w przypadku podjęcia Abonentem działań, o których mowa w ust. 11 pkt f) i g), lub gdy szkoda poniesiona przez Operatora przewyższy zastrzeżoną opłatę specjalną (§ 12).

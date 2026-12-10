@@ -170,13 +170,109 @@ def streszcz_metoda_1(tekst: str, model: str = MODEL, num_ctx: int = NUM_CTX) ->
 
 # --- Metoda 2: fragmenty + łączenie ------------------------------------------
 
+import re
+
+MAX_ZNAKOW_FRAGMENT = 4500
+
+PROMPT_FRAGMENT = """Poniżej znajduje się fragment dokumentu prawnego.
+
+Wypisz w punktach najważniejsze postanowienia z TEGO FRAGMENTU (strony, przedmiot,
+opłaty, terminy, zabezpieczenia, obowiązki, zakazy, wypowiedzenie/rozwiązanie,
+kary i odpowiedzialność). Na końcu każdego punktu podaj w nawiasie paragraf lub
+jednostkę redakcyjną, jeśli występuje we fragmencie, np. (§ 9 ust. 5).
+Nie dodawaj żadnych informacji, ocen ani faktów spoza tego fragmentu.
+
+FRAGMENT:
+\"\"\"
+{fragment}
+\"\"\"
+
+NOTATKI Z FRAGMENTU:"""
+
+PROMPT_LACZENIE = """Poniżej znajdują się notatki ze streszczenia kolejnych fragmentów tego samego dokumentu prawnego.
+
+Połącz je w jedno spójne, rzeczowe streszczenie w formie listy punktowanej (10–12 punktów).
+Każdy punkt to jeden ważny zapis dokumentu: kto, co musi lub czego nie może,
+w jakim terminie, za ile lub pod jaką sankcją, z podaniem numeru paragrafu na końcu.
+Zachowaj dokładnie wszystkie terminy, liczby, kwoty, procenty, proporcje i numery paragrafów (§).
+Nie powielaj tych samych punktów i nie dodawaj niczego spoza poniższego materiału.
+
+MATERIAŁ CZĄSTKOWY:
+\"\"\"
+{streszczenia_czesciowe}
+\"\"\"
+
+FINALNE STRESZCZENIE:"""
+
+
+def podziel_na_fragmenty(tekst: str, max_znakow: int = MAX_ZNAKOW_FRAGMENT) -> list[str]:
+    """Dzieli dokument po granicach paragrafów (§ ...), łącząc je do max_znakow."""
+    czesci = re.split(r"(?m)(?=^§\s*\d+\b)", tekst.strip())
+    czesci = [c.strip() for c in czesci if c.strip()]
+
+    fragmenty: list[str] = []
+    biezacy = ""
+
+    for czesc in czesci:
+        if len(czesc) > max_znakow:
+            if biezacy:
+                fragmenty.append(biezacy)
+                biezacy = ""
+            for i in range(0, len(czesc), max_znakow):
+                fragmenty.append(czesc[i : i + max_znakow].strip())
+            continue
+
+        kandydat = f"{biezacy}\n\n{czesc}".strip() if biezacy else czesc
+        if len(kandydat) <= max_znakow:
+            biezacy = kandydat
+        else:
+            if biezacy:
+                fragmenty.append(biezacy)
+            biezacy = czesc
+
+    if biezacy:
+        fragmenty.append(biezacy)
+
+    return fragmenty
+
+
 def streszcz_metoda_2(tekst: str, model: str = MODEL, num_ctx: int = NUM_CTX) -> dict:
-    """
-    TODO (K. Brzóska): podział na fragmenty, streszczenie każdego fragmentu
-    przez zapytaj_model(), a potem jedno zapytanie łączące.
-    Zwróć słownik z tymi samymi kluczami co streszcz_metoda_1.
-    """
-    raise NotImplementedError("Metoda 2 nie jest jeszcze zaimplementowana.")
+    """Dzieli dokument na fragmenty, streszcza każdy przez zapytaj_model() i łączy jednym zapytaniem."""
+    fragmenty = podziel_na_fragmenty(tekst)
+    odpowiedzi: list[dict] = []
+    notatki: list[str] = []
+
+    for idx, frag in enumerate(fragmenty, start=1):
+        odp = zapytaj_model(
+            PROMPT_FRAGMENT.format(fragment=frag),
+            model=model,
+            num_ctx=num_ctx,
+        )
+        odpowiedzi.append(odp)
+        notatki.append(f"[Fragment {idx}/{len(fragmenty)}]\n{odp['tekst']}")
+
+    odp_laczaca = zapytaj_model(
+        PROMPT_LACZENIE.format(streszczenia_czesciowe="\n\n".join(notatki)),
+        model=model,
+        num_ctx=num_ctx,
+    )
+    odpowiedzi.append(odp_laczaca)
+
+    wejscia = [o["tokeny_wejscia"] for o in odpowiedzi if o["tokeny_wejscia"] is not None]
+    wyjscia = [o["tokeny_wyjscia"] for o in odpowiedzi if o["tokeny_wyjscia"] is not None]
+    kompletnosc = all(
+        sprawdz_kompletnosc(o["tokeny_wejscia"], num_ctx) for o in odpowiedzi
+    )
+
+    return {
+        "metoda": 2,
+        "streszczenie": odp_laczaca["tekst"],
+        "liczba_zapytan": len(odpowiedzi),
+        "tokeny_wejscia": sum(wejscia) if wejscia else None,
+        "tokeny_wyjscia": sum(wyjscia) if wyjscia else None,
+        "czas_s": round(sum(o["czas_s"] for o in odpowiedzi), 1),
+        "wejscie_kompletne": kompletnosc,
+    }
 
 
 # --- Uruchomienie z linii poleceń --------------------------------------------
