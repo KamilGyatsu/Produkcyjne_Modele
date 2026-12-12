@@ -1,0 +1,16 @@
+{
+  "metoda": 1,
+  "streszczenie": "- **Strony i przedmiot umowy:** Umowa zawierana jest pomiędzy P4 Sp. z o.o., a Abonentem na podstawie Regulaminu, Cenniku oraz warunków Oferty Promocyjnej (§ 1).\n\n- **Obowiązki Operatora:** Operator zobowiązuje się do świadczenia usług w obliczu Umowy i Regulaminu, a Abonento do terminowego uiszczania opłat za wykonane usługi oraz przestrzegania postanowień Regulaminu (§ 1).\n\n- **Abonament:** Abonament stanowi stałą opłatę ponoszoną przez Abonenta z tytułu korzystania z usług Operatora, w tym usług świadczonych na podstawie Cenniku i innych warunków (§ 2).\n\n- **Kaucja:** Operator może wezwać do wpłacenia Kaucji w przypadku niewykonania zobowiązań przez Abonenta lub przekroczenia Limitu Kredytowego, a Kaucja jest zdeponowana na odrębnym rachunku bankowym (§ 7).\n\n- **Zakres usług:** Operator świadczy Usługi Telekomunikacyjne w ramach istniejących możliwości technicznych i zgodnej z normami ETSI jakością, a Abonenci mają dostęp do sieci telekomunikacyjnych innych operatorów (§ 8).\n\n- **Odpowiedzialność Operatora:** Operator nie ponosi odpowiedzialności za niewykonanie Umowy w przypadku braku możliwości świadczenia Usług Telekomunikacyjnych podczas korzystania z sieci Operatorów Zagranicznych lub innych operatorów (§ 9).\n\n- **Zobowiązania Abonenta:** Abonent zobowiązuje się do chronienia Karty SIM/USIM przed kradzieżą, zniszczeniem i utratą, a także do niezwłocznego poinformowania Operatora o zagubieniu lub kradzieży Karty SIM/USIM (§ 10).\n\n- **Zobowiązania Operatora:** Operator zobowiązuje się do świadczenia usług na warunkach określonych w Regulaminie i Umowie, a Abonentowi jest przysługuje prawo ograniczenia możliwości inicjowania połączeń (§ 11).\n\n- **Rachunek Telekomunikacyjny:** Rachunki Telekomunikacyjne będą dostarczane Abonentom listem zwykłym lub przez sieć Internet, a opłaty są naliczane w Okresach Rozliczeniowych (§ 12).\n\n- **Płatności:** Abonento zobowiązuje się do uiszczania należności wynikającej z Rachunku Telekomunikacyjnego na wskazany przez Operatora rachunek bankowy w terminie do 14 dni od daty jego wystawienia (§ 13).\n\n- **Reklamacje:** Abonent może złożyć reklamację pisemnie, telefonicznie lub za pośrednictwem strony internetowej Operatora, a Operator udziela odpowiedzi w formie pisemnej w terminie 30 dni od daty jej złożenia (§ 14).\n\n- **Czas obowiązywania umowy:** Umowa może być zawarta na czas nieokreślony lub określony, a w przypadku wygaśnięcia Umowy Operator ma prawo do zaprzestania świadczenia Usług Telekomunikacyjnych (§ 16).\n\n- **Ochrona danych osobowych:** Dane osobowe Abonentów są przetwarzane przez P4 zgodnie z ustawą o ochronie danych osobowych, a Operator gwarantuje realizację uprawnień wynikających z tej ustawy (§ 17).\n\n- **Regulamin obowiązuje od dnia 1 listopada 2010 r.**",
+  "liczba_zapytan": 1,
+  "tokeny_wejscia": 17449,
+  "tokeny_wyjscia": 900,
+  "czas_s": 53.5,
+  "wejscie_kompletne": false,
+  "dokument": "Regulamin świadczenia Usług Telekom.txt",
+  "backend": "lmstudio",
+  "model": "qwen2.5-7b-instruct",
+  "num_ctx": 16384,
+  "temperature": 0,
+  "slowa": 371,
+  "znaki": 2755
+}
