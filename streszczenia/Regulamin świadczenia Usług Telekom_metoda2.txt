@@ -1,0 +1,65 @@
+1. **Regulamin i Umowa**:
+   - Operator zobowiązany jest do świadczenia usług zgodnie z Regulaminem, a Abonent zobowiązany do terminowego uiszczania opłat za wykonane usługi.
+   - Umowa zawierana jest w formie pisemnej pod rygorem nieważności.
+
+2. **Zakres Usług Telekomunikacyjnych**:
+   - Abonenci mają dostęp do sieci telekomunikacyjnych innych operatorów krajowych i zagranicznych.
+   - Usługi Telekomunikacyjne świadczone są 24 godziny na dobę, 7 dni w tygodniu.
+
+3. **Zakładanie Umowy**:
+   - Umowa zawierana jest z osobą upoważnioną przez Operatora.
+   - Abonent może zawrzeć umowę osobiście lub przez pełnomocnika, który musi okazać dowód osobisty.
+   - Umowa zostaje zawarta w czasie nie dłuższym niż 10 dni roboczych od dnia zawarcia.
+
+4. **Dokumenty i terminy**:
+   - Potencjalny Abonent musi udokumentować swoje dane, takie jak tożsamość i aktualne miejsce zamieszkania.
+   - Pełnomocnictwo do zawarcia Umowy powinno być sporządzone w formie pisemnej z podpisem notarialnie poświadczonym.
+
+5. **Kaucja**:
+   - Operator może wymagać wpłacenia Kaucji przed podpisaniem Umowy lub jej wykonywaniem.
+   - Wypłata Kaucji jest wymagana w przypadku:
+     a) powzięcia przez Operatora uzasadnionych wątpliwości dotyczących wykonania zobowiązań Abonenta,
+     b) aktywacji usług o podwyższonym ryzyku kredytowym (roaming, usługi premium),
+     c) przekroczenia Limitu Kredytowego przez Abonenta.
+   - Wysokość Kaucji jest określona w Cenniku lub Ofercie Promocyjnej.
+
+6. **Zakres Usług**:
+   - Abonenci mają dostęp do sieci telekomunikacyjnych innych operatorów krajowych i zagranicznych, z którymi Operator ma umowy.
+   - Lista operatorów i krajów dostępnych jest dostępna w Punktach Sprzedaży P4 oraz na stronie internetowej Operatora.
+
+7. **Zasady pobierania Kaucji**:
+   - Kaucja nie jest zaliczką ani przedpłata z tytułu należności Operatora i jest zdeponowana na odrębnym, nieoprocentowanym rachunku bankowym Operatora.
+   - Abonenci zobowiązani są wpłacić Kaucję na żądanie Operatora w wyznaczonym przez Operatora terminie.
+
+8. **Zakazy**:
+   - Abonent nie może wykonywać działań powodujących zakłócenia pracy urządzeń aktywnych podłączonych do Sieci Telekomunikacyjnej.
+   - Abonent nie może kierować ruchem pochodzącym z innych sieci telekomunikacyjnych bez zgody Operatora.
+
+9. **Obowiązki Abonenta**:
+   - Abonent jest zobowiązany do terminowego regulowania wszelkich należności związanych z korzystaniem z usług świadczonych przez Operatora.
+   - Abonent musi niezwłocznie poinformować Operatora o wszczęciu wobec Abonenta postępowania likwidacyjnego lub układowego.
+
+10. **Zabezpieczenia Karty SIM/USIM**:
+    - Abonent jest zobowiązany do chronienia Karty SIM/USIM przed kradzieżą, zniszczeniem, uszkodzeniem, zagubieniem lub utratą w inny sposób.
+    - Abonent musi pisemnie potwierdzić fakt zagubienia, kradzieży lub utraty Karty SIM/USIM na adres OK najpóźniej w terminie 5 Dni Roboczych od daty zgłoszenia.
+
+11. **Terminy i procedury**:
+    - Wypowiedzenie Umowy wymaga formy pisemnej pod rygorem nieważności.
+    - Abonent ma prawo żądać zapłaty kary umownej w wysokości 1/30 wartości średniej opłaty miesięcznej za przerwy w świadczeniu Usług Telekomunikacyjnych trwające dłużej niż 24 godziny.
+    - Wypłata kary umownej następuje na podstawie reklamacji złożonej przez Abonenta i uznanej przez Operatora, w terminie 14 dni od daty uznania reklamacji.
+
+12. **Odpowiedzialność Operatora**:
+    - Operator nie ponosi odpowiedzialności za niewykonanie lub nienależyte wykonanie Usług Telekomunikacyjnych.
+    - Operator nie ponosi odpowiedzialności za przerwy w świadczeniu Usług Telekomunikacyjnych wynikające z nieosiągnięcia parametrów technicznych zgodnych ze standardami ETSI przez Telefon używany przez Abonenta.
+
+13. **Ochrona danych osobowych**:
+    - Operator przetwarza i przechowuje dane Abonentów w celu świadczenia usług telekomunikacyjnych.
+    - Abonent ma prawo dostępu do swoich danych oraz możliwość ich poprawy lub usunięcia.
+
+14. **Zakres umowy**:
+   - Umowa może być zawarta na czas nieokreślony albo na czas określony.
+   - Umowa wygasa wskutek utraty przez Operatora uprawnień do prowadzenia działalności telekomunikacyjnej, śmierci Abonenta z zastrzeżeniem ust. 4 poniżej, utraty bytu prawnego Abonenta niebędącego osobą fizyczną oraz upływu okresu na który została zawarta.
+   - Zarówno Abonent, jak i Operator są uprawnieni do rozwiązania Umowy z zachowaniem okresu wypowiedzenia wynoszącego 30 dni.
+
+15. **Obsługa Klienta**:
+    - Abonenci mają możliwość kontaktu z OK oraz korzystania z usług obsługi posprzedażnej w godzinach pracy Punktu Sprzedaży P4
