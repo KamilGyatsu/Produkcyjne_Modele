@@ -1,0 +1,109 @@
+{
+  "opis": "Ręczna ocena streszczeń po dwóch korektach promptów i długości fragmentów (zadanie 5). Kryteria identyczne jak w ocena_reczna_1.json: zapis uznajemy za znaleziony, gdy oddaje główny sens i zawiera co najmniej jeden kluczowy fakt (bez odwróconego sensu). Błędne paragrafy odnotowujemy w uwagach.",
+  "oceniajacy": "Kamil Brzóska",
+  "ustawienia": "LM Studio, qwen2.5-7b-instruct, Context Length 24576, temperature 0, max_tokens 1500, repeat_penalty 1.1, wersja=korekta2, max_znakow=9000",
+  "oceny": [
+    {
+      "dokument": "umowa_najmu",
+      "metoda": 1,
+      "streszczenie": "streszczenia_korekta2/umowa_najmu_metoda1.json",
+      "znalezione": {
+        "N1": "pkt 1–2: Gmina Miasto Zakopane, 135,60 m², Aleja 3 Maja 5, działalność handlowo-usługowa",
+        "N2": "pkt 3: zakaz podnajmu i oddania osobie trzeciej bez zgody Wynajmującego",
+        "N3": "pkt 4: zakaz towarów erotycznych, gier hazardowych, działalności nocą i w dni świąteczne",
+        "N4": "pkt 5: adaptacja i wyposażenie bez obowiązku zwrotu nakładów",
+        "N5": "pkt 7–8: obniżka 50%, roczna waloryzacja, termin płatności do 15. dnia miesiąca i zastrzeżenie dla grudnia 2026",
+        "N6": "pkt 8: zaliczki na media płatne do 15. dnia miesiąca",
+        "N7": "pkt 10: kaucja w wysokości dwumiesięcznego czynszu brutto, zaspokajanie roszczeń z kaucji"
+      },
+      "niezgodnosci": [
+        {
+          "punkt": 4,
+          "zdanie": "działalności handlu artystycznymi lub erotycznymi",
+          "dlaczego": "Zniekształcenie tekstu: umowa zakazuje sprzedaży artykułów spożywczych i alkoholu (§ 2 ust. 9), a nie handlu artykułami artystycznymi."
+        },
+        {
+          "punkt": 7,
+          "zdanie": "obniżony o 50% w pierwszym roku umowy",
+          "dlaczego": "Dopowiedzenie: obniżka 50% obowiązuje na czas wykończenia lokalu do wskazanej daty (§ 6 ust. 2), a nie przez pierwszy rok umowy."
+        }
+      ],
+      "uwagi": "Wyraźny wzrost pokrycia (70% vs 50% w bazie) i bardzo krótki czas (17,6 s, 0 powtórzeń). Nadal brakuje rozwiązania/wypowiedzenia (N8), aktu notarialnego (N9) i konkretów o zwrocie lokalu oraz stawkach kar (N10). Błędne paragrafy w pkt 8–9."
+    },
+    {
+      "dokument": "umowa_najmu",
+      "metoda": 2,
+      "streszczenie": "streszczenia_korekta2/umowa_najmu_metoda2.json",
+      "znalezione": {
+        "N1": "pkt 1–2: Gmina Miasto Zakopane, 135,60 m², ul. Aleja 3 Maja 5",
+        "N2": "pkt 3: zakaz oddawania lokalu osobie trzeciej bez zgody Wynajmującego",
+        "N6": "pkt 7: zaliczki na media rozliczane pośrednio płatne do 15. dnia miesiąca",
+        "N7": "pkt 9–11: dopłata kaucji w 7 dni, zaspokajanie roszczeń z kaucji, uzupełnienie do 2 czynszów brutto w 7 dni",
+        "N8": "pkt 4–5, 12: wezwanie z terminem min. 14 dni oraz rozwiązanie ze skutkiem natychmiastowym"
+      },
+      "niezgodnosci": [
+        {
+          "punkt": 6,
+          "zdanie": "czynszu w wysokości [puste pole] zł brutto za przedmiot umowy plus VAT, co ma miejsce w terminie 14 dni od zawarcia umowy",
+          "dlaczego": "Dwa błędy: czynsz to kwota netto plus VAT (a nie brutto plus VAT), a termin płatności to 15. dzień miesiąca, nie 14 dni od zawarcia umowy (§ 6 ust. 1 i 8)."
+        },
+        {
+          "punkt": 8,
+          "zdanie": "Wynajmujący wpłaci na rzecz Najemcy kaucję w wysokości dwumiesięcznego czynszu najmu brutto.",
+          "dlaczego": "Odwrócony sens: to Najemca wpłaca kaucję na rzecz Wynajmującego (§ 7 ust. 1)."
+        }
+      ],
+      "uwagi": "Duże przyspieszenie względem bazy (34,1 s przy 4 zapytaniach vs 984,7 s przy 8 zapytaniach) i 0 powtórzeń. Brakuje N3, N4, N5 (zdyskwalifikowane przez błędy), N9 i N10; brak numerów paragrafów."
+    },
+    {
+      "dokument": "regulamin_uslug_telekomunikacyjnych",
+      "metoda": 1,
+      "streszczenie": "streszczenia_korekta2/Regulamin świadczenia Usług Telekom_metoda1.json",
+      "znalezione": {
+        "R1": "pkt 1, 10: P4 Sp. z o.o., Warszawa, ul. Taśmowa 7, KRS 0000217207, NIP 951-21-20-077",
+        "R3": "pkt 3: uzależnienie zawarcia umowy od Kaucji i wezwanie do wpłaty po przekroczeniu Limitu Kredytowego",
+        "R7": "pkt 8: złożenie reklamacji w terminie 12 miesięcy od ostatniego dnia Okresu Rozliczeniowego",
+        "R10": "pkt 9: powiadomienie o zmianie Regulaminu z wyprzedzeniem co najmniej 1 miesiąca"
+      },
+      "niezgodnosci": [
+        {
+          "punkt": 6,
+          "zdanie": "Operator może wezwać do wpłacenia Kaucji lub Limitu Kredytowego",
+          "dlaczego": "Limit Kredytowy nie podlega wpłacie — jest to ustalany przez Operatora próg, po którego przekroczeniu może on żądać Kaucji (§ 7 ust. 2 i 8)."
+        },
+        {
+          "punkt": 7,
+          "zdanie": "Operator nie ponosi odpowiedzialności za niewykonanie Umowy w przypadku braku możliwości świadczenia Usług Telekomunikacyjnych.",
+          "dlaczego": "Nadmierne uogólnienie odwracające zasadę z § 9 ust. 1: Operator ponosi odpowiedzialność za niewykonanie usług, a wyłączenie z § 9 ust. 2 dotyczy wyłącznie połączeń w sieciach innych/zagranicznych operatorów."
+        }
+      ],
+      "uwagi": "Czas spadł z 307,4 s do 27,4 s, ale model bezrefleksyjnie przepisał nagłówki kategorii z promptu (np. podnajem, akt notarialny) i powtórzył pkt 9 w pkt 11 (1 powtórzenie). Brak R2, R4, R5, R6, R8 i R9."
+    },
+    {
+      "dokument": "regulamin_uslug_telekomunikacyjnych",
+      "metoda": 2,
+      "streszczenie": "streszczenia_korekta2/Regulamin świadczenia Usług Telekom_metoda2.json",
+      "znalezione": {
+        "R1": "pkt 1: P4 Sp. z o.o., Warszawa, ul. Taśmowa 7, KRS 0000217207, NIP 951-21-20-077",
+        "R2": "pkt 6: prawo odstąpienia od umowy w ciągu 10 dni od zawarcia",
+        "R3": "pkt 5: Kaucja jako zabezpieczenie opłat i jej rozliczenie w dniu ostatecznego rozliczenia",
+        "R4": "pkt 8: odpowiedzialność Operatora za szkodę z wyłączeniem utraconych korzyści",
+        "R6": "pkt 9: odsetki ustawowe za opóźnienie w zapłacie Rachunku Telekomunikacyjnego",
+        "R9": "pkt 11: rozwiązanie umowy ze skutkiem natychmiastowym lub zawieszenie usług bez odszkodowania"
+      },
+      "niezgodnosci": [
+        {
+          "punkt": 1,
+          "zdanie": "Wynajmujący/Operator to P4 Sp. z o.o. ... Umowa zawierana jest między Wynajmującym/Operatorem a Najemcą/Abonentem (pkt 1 i 3)",
+          "dlaczego": "Przeniesienie terminologii z promptu spoza dokumentu — w regulaminie telekomunikacyjnym nie występuje Wynajmujący ani Najemca."
+        },
+        {
+          "punkt": 6,
+          "zdanie": "a Abonent może odstąpić od Umowy w ciągu 10 dni od jej zawarcia",
+          "dlaczego": "Nieścisłe uogólnienie: prawo odstąpienia w 10 dni przysługuje wyłącznie Konsumentowi przy umowie zawartej na odległość lub poza lokalem przedsiębiorstwa (§ 3 ust. 9), a nie każdemu Abonentowi."
+        }
+      ],
+      "uwagi": "Największa poprawa efektywności: czas spadł z 1481,5 s (18 zapytań) do 71,2 s (8 zapytań), pokrycie wzrosło z 50% do 60%, 0 powtórzeń. Brak R5, R7, R8 i R10; drobne błędy numeracji paragrafów (np. § 17 ust. 1 zamiast § 1, § 16 ust. 10 zamiast ust. 11)."
+    }
+  ]
+}

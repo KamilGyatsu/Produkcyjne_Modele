@@ -1,0 +1,18 @@
+{
+  "metoda": 1,
+  "streszczenie": "1. **Przedmiot Regulaminu**:\n   - Regulamin określa zasady świadczenia Usług Telekomunikacyjnych na rzecz Abonentów przez spółkę P4 Sp. z o.o.\n   (§ 1).\n\n2. **Definicje**:\n   - Definicje pojęć używanych w regulaminie są podane, takie jak Abonent, Abonament, Cennik, Karta SIM/USIM, Kaucja, Hasło, Kod PIN i Kod PUK.\n   (§ 2).\n\n3. **Zakazy, ograniczenia działalności lub podnajmu**:\n   - Operator ma prawo uzależnić zawarcie Umowy od wpłacenia Kaucji oraz może wezwać do jej wpłaty w przypadku przekroczenia Limitu Kredytowego.\n   (§ 7, § 8).\n\n4. **Adaptacja/nakłady lub zasady korzystania z usług/sprzętu**:\n   - Abonenci mają dostęp do sieci telekomunikacyjnych innych operatorów krajowych i zagranicznych, ale jakość tych usług może się różnić.\n   (§ 8).\n\n5. **Opłaty, czynsz/rachunki, terminy płatności, obniżki, waloryzacja i odsetki**:\n   - Opłaty za usługi są określone w Rachunku Telekomunikacyjnym wystawionym przez Operatora.\n   (§ 9, § 12).\n\n6. **Kaucja, limit kredytowy i inne zabezpieczenia**:\n   - Operator może wezwać do wpłacenia Kaucji lub Limitu Kredytowego w przypadku przekroczenia przyznanych wartości.\n   (§ 7, § 8).\n\n7. **Odpowiedzialność stron, kary umowne, utrata nośników/zwrot przedmiotu**:\n   - Operator nie ponosi odpowiedzialności za niewykonanie Umowy w przypadku braku możliwości świadczenia Usług Telekomunikacyjnych.\n   (§ 9).\n\n8. **Reklamacje, czas obowiązywania, wypowiedzenie, rozwiązanie natychmiastowe, ulgi, akt notarialny**:\n   - Abonent może złożyć reklamację w terminie 12 miesięcy od ostatniego dnia Okresu Rozliczeniowego.\n   (§ 14).\n\n9. **Zmiany umowy/regulaminu, aktualizacja danych i właściwość sądu**:\n   - Operator powiadomi Abonenta o każdej proponowanej zmianie w Regulaminie z wyprzedzeniem co najmniej jednego miesiąca.\n   (§ 18).\n\n10. **Strony i dokładne dane identyfikacyjne / przedmiot umowy**:\n    - Operator to P4 Sp. z o.o., siedziba w Warszawie, ul. Taśmowa 7, KRS 0000217207, NIP 951-21-20-077.\n    (§ 1).\n\n11. **Adresy i dane kontaktowe**:\n    - Operator powiadomi Abonenta o każdej proponowanej zmianie w Regulaminie z wyprzedzeniem co najmniej jednego miesiąca.\n    (§ 18).",
+  "liczba_zapytan": 1,
+  "tokeny_wejscia": 17783,
+  "tokeny_wyjscia": 782,
+  "czas_s": 27.4,
+  "wejscie_kompletne": true,
+  "dokument": "Regulamin świadczenia Usług Telekom.txt",
+  "backend": "lmstudio",
+  "model": "qwen2.5-7b-instruct",
+  "num_ctx": 24576,
+  "temperature": 0,
+  "wersja_promptu": "korekta2",
+  "slowa": 285,
+  "znaki": 2137,
+  "powtorzone_punkty": 1
+}

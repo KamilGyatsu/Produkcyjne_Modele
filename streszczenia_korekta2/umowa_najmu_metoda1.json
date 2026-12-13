@@ -1,0 +1,18 @@
+{
+  "metoda": 1,
+  "streszczenie": "1. Umowa na najmu lokalu użytkowego zawarta jest w Zakopanem między Gminą Miastem Zakopane a Najemcą. Lokal znajduje się przy ul. Aleja 3 Maja 5, powierzchnia wynosi 135,60 m² (§ 1).\n\n2. Lokal oddaje Wynajmujący na używanie przez Najemcę dla prowadzenia działalności handlowo-usługowej (§ 2).\n\n3. Najemca zobowiązany jest do wykorzystywania lokalu tylko w zakresie określonym umową, nie może go podnajmuć ani oddać osobie trzeciej bez zgody Wynajmującego (§ 2 ust. 7-8).\n\n4. Lokal nie może być używany do prowadzenia działalności handlu artystycznymi lub erotycznymi, gier hazardowych czy innej prowadzonej nocą lub w dni świąteczne (§ 2 ust. 9).\n\n5. Najemca musi dokonać adaptacji i wyposażenia lokalu zgodnie z przepisami prawidłowej gospodarki, bez obowiązku zwrotu nakładów Wynajmującego (§ 3).\n\n6. Najemca zobowiązany jest do regularnych drobnych napraw, utrzymania w porządku technicznym i estetycznym oraz ubezpieczenia przedmiotu najmu od zdarzeń losowych (§ 4).\n\n7. Czynsz wynajmu wynosi [puste pole] zł brutto, obniżony o 50% w pierwszym roku umowy, a następnie waloryzowany rocznie (§ 6 ust. 1-2).\n\n8. Najemca zobowiązany jest do zapłaty czynszu i zaliczek na media w terminie 15 dnia miesiąca, z zastrzeżeniem terminów dla grudnia 2026 r. (§ 6 ust. 3-4).\n\n9. W przypadku opóźnienia w zapłacie czynszu naliczane są odsetki (§ 10 ust. 1), a za nieprawidłowe wykorzystanie lokalu kar umowna (§ 8).\n\n10. Wynajmujący może zasądzić roszczenia z kwoty kaucji, która wynosi dwumiesięczny czynsz brutto (§ 7 ust. 1-4).\n\n11. Spory rozstrzyga Sąd Powszechny Właściwy dla Wynajmującego (§ 9 ust. 3).",
+  "liczba_zapytan": 1,
+  "tokeny_wejscia": 8814,
+  "tokeny_wyjscia": 607,
+  "czas_s": 17.6,
+  "wejscie_kompletne": true,
+  "dokument": "umowa_najmu.txt",
+  "backend": "lmstudio",
+  "model": "qwen2.5-7b-instruct",
+  "num_ctx": 24576,
+  "temperature": 0,
+  "wersja_promptu": "korekta2",
+  "slowa": 244,
+  "znaki": 1599,
+  "powtorzone_punkty": 0
+}

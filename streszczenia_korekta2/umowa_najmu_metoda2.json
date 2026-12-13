@@ -1,0 +1,19 @@
+{
+  "metoda": 2,
+  "streszczenie": "1. Wynajmujący to Gmina Miasto Zakopane z siedzibą w Zakopanem, ul. Kościuszki 13, NIP 736-000-77-98.\n2. Umowa wynajmu dotyczy lokalizacji o powierzchni 135,60 m² położonej przy ul. Aleja 3 Maja 5 w Zakopanem.\n3. Najemca zobowiązany jest do wykorzystywania lokalu wyłącznie w określonym zakresie i nie może go oddawać osobie trzeciej bez zgody Wynajmującego.\n4. Wynajmujący ma prawo wezwania Najemcę do zaprzestania naruszenia obowiązków umownych, wyznaczania dodatkowego terminu nie krótszego niż 14 dni oraz rozwiązania umowy.\n5. Wynajmujący może rozwiązać umowę natychmiastowo w przypadku naruszenia przez Najemcę określonych obowiązków.\n6. Najemca zobowiązany jest do zapłaty czynszu w wysokości [puste pole] zł brutto za przedmiot umowy plus VAT, co ma miejsce w terminie 14 dni od zawarcia umowy.\n7. Najemca zobowiązany jest do wpłacenia zaliczek na media rozliczane pośrednio, które muszą być zapłacone najpóźniej do 15 dnia miesiąca.\n8. Wynajmujący wpłaci na rzecz Najemcy kaucję w wysokości dwumiesięcznego czynszu najmu brutto.\n9. Najemca zobowiązany jest do dopłacania brakującej części kaucji w terminie 7 dni od zawarcia umowy.\n10. Wynajmujący może zaspokajać roszczenia z kwoty kaucji, w tym odsetek.\n11. Po zaspokojeniu roszczeń z kwoty kaucji Najemca zobowiązany jest do jej uzupełnienia do wysokości dwumiesięcznego aktualnego czynszu najmu brutto w terminie 7 dni.\n12. Wynajmujący ma prawo do rozwiązania umowy w drodze odrębnego oświadczenia, ze skutkiem natychmiastowym, jeśli Najemca nie uzupełni kaucji w terminie.",
+  "liczba_zapytan": 4,
+  "tokeny_wejscia": 11212,
+  "tokeny_wyjscia": 1389,
+  "czas_s": 34.1,
+  "wejscie_kompletne": true,
+  "max_znakow_fragment": 9000,
+  "dokument": "umowa_najmu.txt",
+  "backend": "lmstudio",
+  "model": "qwen2.5-7b-instruct",
+  "num_ctx": 24576,
+  "temperature": 0,
+  "wersja_promptu": "korekta2",
+  "slowa": 222,
+  "znaki": 1536,
+  "powtorzone_punkty": 0
+}

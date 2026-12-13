@@ -1,0 +1,18 @@
+{
+  "metoda": 1,
+  "streszczenie": "1. Regulamin określa zasady świadczenia usług telekomunikacyjnych dla abonentów przez P4 Sp. z o.o., siedziba w Warszawie, ul. Taśmowa 7.\n2. Abonament jest stałą opłatą za dostęp do sieci i korzystanie z usług Operatora oraz innych usług określonych w Cenniku.\n3. Operator ma prawo uzależnić podpisanie Umowy od wpłacenia Kaucji, a Abonentowi przysługuje prawo odstąpienia od Umowy w ciągu 10 dni od jej zawarcia.\n4. Operator zobowiązany jest do aktywacji Karty SIM/USIM i przyznania Numeru MSISDN w ciągu 10 Dni Roboczych od daty zawarcia Umowy.\n5. Abonentowi przysługuje prawo ograniczenia możliwości inicjowania połączeń, a Operatorowi – do zmiany numeru MSISDN na wniosek Abonenta lub z powodów technicznych.\n6. Rachunki Telekomunikacyjne będą dostarczane listem zwykłym lub poprzez sieć Internet, za wyjątkiem okresów bez wykonania usług.\n7. Operator ma prawo do naliczenia odsetek za zaległe płatności i ograniczenia świadczenia usług w przypadku opóźnień ponad 14 dni.\n8. Abonentowi przysługuje prawo żądania zapłaty kary umownej w przypadku przerw w świadczeniu usług, a Operatorowi – do zablokowania usług na rzecz Abonenta w sytuacjach niewykonania Umowy.\n9. Reklamacje mogą być złożone pisemnie lub telefonicznie, a odpowiedzi Operatora powinny być udzielane w terminie 30 dni od daty wniesienia reklamacji.\n10. Operator zapewnia obsługę Abonenta za pomocą Obsługi Klienta i ma prawo do rejestrowania treści połączeń z OK.\n11. Umowa może być zawarta na czas nieokreślony lub określony, a jej rozwiązywanie wymaga formy pisemnej pod rygorem nieważności.\n12. Operator gwarantuje przestrzeganie tajemnicy telekomunikacyjnej, z wyjątkiem przypadków dozwolonych na podstawie przepisów prawa.",
+  "liczba_zapytan": 1,
+  "tokeny_wejscia": 17506,
+  "tokeny_wyjscia": 566,
+  "czas_s": 23.3,
+  "wejscie_kompletne": true,
+  "dokument": "Regulamin świadczenia Usług Telekom.txt",
+  "backend": "lmstudio",
+  "model": "qwen2.5-7b-instruct",
+  "num_ctx": 24576,
+  "temperature": 0,
+  "wersja_promptu": "korekta1",
+  "slowa": 244,
+  "znaki": 1697,
+  "powtorzone_punkty": 0
+}

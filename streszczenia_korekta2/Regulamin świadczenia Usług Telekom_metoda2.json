@@ -1,0 +1,19 @@
+{
+  "metoda": 2,
+  "streszczenie": "1. Wynajmujący/Operator to P4 Sp. z o.o., siedziba w Warszawie, ul. Taśmowa 7, KRS 0000217207, NIP 951-21-20-077, REGON 015808609 (§ 17 ust. 1).\n2. Abonent to osoba fizyczna, osoba prawna lub jednostka organizacyjna nieposiadająca osobowości prawnej (§ 2 def. 1).\n3. Umowa zawierana jest między Wynajmującym/Operatorem a Najemcą/Abonentem (§ 5 ust. 1).\n4. Abonament to stała opłata ponoszona przez Abonenta z tytułu korzystania z usług Operatora (§ 2 def. 2).\n5. Kaucja to kwota pieniężna wpłacona przez Abonenta jako zabezpieczenie opłat za usługi, jej wysokość jest określona w Cenniku lub Ofercie Promocyjnej (§ 7 ust. 3) i Operator dokona rozliczenia najpóźniej w dniu ostatecznego rozliczenia z Abonentem (§ 7 ust. 4).\n6. Operator ma prawo odmowy zawarcia Umowy lub odstąpienia od Umowy w terminie 10 dni od daty jej zawarcia, a Abonent może odstąpić od Umowy w ciągu 10 dni od jej zawarcia (§ 3 ust. 9).\n7. Operator nie ponosi odpowiedzialności za niewykonanie lub nienależyte wykonanie Usługi Telekomunikacyjnej w przypadku siły wyższej, winy Abonenta lub nieprzestrzegania postanowień Regulaminu, Umowy albo wymagań związanych z Ofertami Promocyjnymi (§ 9 ust. 1-4).\n8. Operator ponosi odpowiedzialność w zakresie szkód poniesionych przez Abonenta, z wyłączeniem utraconych korzyści i przy uwzględnieniu zasad określonych w Umowie (§ 9 ust. 4).\n9. Rachunki Telekomunikacyjne będą dostarczane Abonentom listem zwykłym lub poprzez sieć Internet po złożeniu przez Abonenta stosownego oświadczenia, zaopóźnienia w zapłacie przysługują Operatorowi prawo do naliczenia odsetek ustawowych (§ 12 ust. 4 i 13 ust. 3).\n10. Umowa może być zawarta na czas nieokreślony albo określony, wygasa wskutek utraty uprawnień Operatora do prowadzenia działalności telekomunikacyjnej, śmierci Abonenta, utraty bytu prawnego Abonenta niebędącego osobą fizyczną lub upływu okresu, na który została zawarta (§ 16 ust. 2).\n11. Operator może rozwiązać Umowę ze skutkiem natychmiastowym bez zachowania okresu wypowiedzenia lub zawiesić świadczenie Usług Telekomunikacyjnych bez odszkodowania w przypadku wszczęcia postępowania likwidacyjnego, zaistnienia siły wyższej lub innych wydarzeń o charakterze nadzwyczajnym (§ 16 ust. 10).\n12. Dane osobowe Abonenta przetwarzane są przez Operatora na różne cele (§ 17 ust. 2).",
+  "liczba_zapytan": 8,
+  "tokeny_wejscia": 23505,
+  "tokeny_wyjscia": 2972,
+  "czas_s": 71.2,
+  "wejscie_kompletne": true,
+  "max_znakow_fragment": 9000,
+  "dokument": "Regulamin świadczenia Usług Telekom.txt",
+  "backend": "lmstudio",
+  "model": "qwen2.5-7b-instruct",
+  "num_ctx": 24576,
+  "temperature": 0,
+  "wersja_promptu": "korekta2",
+  "slowa": 332,
+  "znaki": 2298,
+  "powtorzone_punkty": 0
+}
