@@ -1,0 +1,5 @@
+﻿dokument;metoda;model;backend;num_ctx;znalezione_zapisy;zapisy_we_wzorcu;pokrycie_proc;brakujace;niezgodnosci;slowa;znaki;punkty;powtorzone_punkty;liczba_zapytan;tokeny_wejscia;tokeny_wyjscia;czas_s;wejscie_kompletne;cel_spelniony
+umowa_najmu;1;qwen2.5-7b-instruct;lmstudio;24576;5;10;50.0;N3 N4 N8 N9 N10;3;367;2346;15;0;1;8504;865;200.2;True;False
+umowa_najmu;2;qwen2.5-7b-instruct;lmstudio;24576;5;10;50.0;N2 N3 N4 N9 N10;2;313;2115;9;0;8;15442;5350;984.7;True;False
+regulamin_uslug_telekomunikacyjnych;1;qwen2.5-7b-instruct;lmstudio;24576;3;10;30.0;R2 R3 R4 R5 R7 R8 R9;4;401;3009;12;0;1;17473;936;307.4;True;False
+regulamin_uslug_telekomunikacyjnych;2;qwen2.5-7b-instruct;lmstudio;24576;5;10;50.0;R1 R6 R7 R9 R10;4;600;4600;15;1;18;32509;10870;1481.5;True;False

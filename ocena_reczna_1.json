@@ -1,0 +1,78 @@
+{
+  "opis": "Ręczna ocena streszczeń bazowych (zadanie 4). Zapis z wzorca uznajemy za znaleziony, gdy streszczenie oddaje jego główny sens i zawiera co najmniej jeden kluczowy fakt. Zapis podany z odwróconym sensem nie liczy się jako znaleziony. Niezgodność = zdanie sprzeczne z dokumentem albo dodające fakt, którego w dokumencie nie ma. Błędne numery paragrafów odnotowujemy w uwagach, ale nie liczymy ich jako niezgodności.",
+  "oceniajacy": "W. Głowiński",
+  "ustawienia": "LM Studio, qwen2.5-7b-instruct, Context Length 24576, temperature 0, max_tokens 1500, repeat_penalty 1.1, puste pola wzoru zamienione na [puste pole]; metoda 2 bez limitu długości notatek z fragmentów",
+  "oceny": [
+    {
+      "dokument": "umowa_najmu",
+      "metoda": 1,
+      "streszczenie": "streszczenia/umowa_najmu_metoda1.json",
+      "znalezione": {
+        "N1": "pkt 1–2: Gmina Miasto Zakopane, 135,60 m², Aleja 3 Maja 5, działalność handlowo-usługowa",
+        "N2": "pkt 4: zakaz oddania lokalu osobie trzeciej bez pisemnej zgody (bez rygoru nieważności)",
+        "N5": "pkt 12: czynsz netto plus VAT, coroczna waloryzacja wskaźnikiem cen (brak terminu 15. dnia i obniżki 50%)",
+        "N6": "pkt 11, 13: podatek od nieruchomości, deklaracja odpadowa (brak zaliczek na media)",
+        "N7": "pkt 15: kaucja równa dwumiesięcznemu czynszowi brutto"
+      },
+      "niezgodnosci": [
+        {"punkt": 7, "zdanie": "koszt tych prac wynosi 50% od wylicytowanej kwoty czynszu", "dlaczego": "Adaptacja jest na koszt Najemcy bez zwrotu nakładów (§ 3 ust. 2). 50% to obniżka czynszu na czas wykończenia lokalu (§ 6 ust. 2), a nie koszt prac."},
+        {"punkt": 10, "zdanie": "ubezpieczenia lokalu ... zgodnie z przepisami obowiązującymi w danym czasie", "dlaczego": "Dopowiedzenie; dokument nie odwołuje się do przepisów przy obowiązku ubezpieczenia (§ 4 ust. 1 lit. g)."},
+        {"punkt": 13, "zdanie": "zapłaty czynszu i zaliczek na media w terminie 7 dni od daty podpisania umowy", "dlaczego": "7 dni dotyczy złożenia deklaracji odpadowej (§ 6 ust. 6). Czynsz i zaliczki płaci się do 15. dnia każdego miesiąca (§ 6 ust. 8)."}
+      ],
+      "uwagi": "Pętla zniknęła po zamianie pustych pól wzoru: 15 punktów, 367 słów, 0 powtórzeń. Brak zakazanych rodzajów działalności (N3), braku zwrotu nakładów (N4), rozwiązania umowy (N8), aktu notarialnego (N9) i kar (N10), czyli całej treści od § 5 dalej poza kaucją. Błędne paragrafy w pkt 7–11 i 14 (np. § 5 ust. 7 zamiast § 6 ust. 7, § 10 ust. 10 zamiast § 6 ust. 10)."
+    },
+    {
+      "dokument": "umowa_najmu",
+      "metoda": 2,
+      "streszczenie": "streszczenia/umowa_najmu_metoda2.json",
+      "znalezione": {
+        "N1": "pkt 1–2: lokal nr C, 135,60 m², Aleja 3 Maja 5, działalność handlowo-usługowa",
+        "N5": "pkt 5: czynsz netto plus VAT 23% = brutto (brak terminu płatności, obniżki 50% i waloryzacji)",
+        "N6": "pkt 6: podatek od nieruchomości, deklaracja odpadowa (brak zaliczek na media)",
+        "N7": "pkt 7–9: kaucja dwumiesięczna, uzupełnienie w 7 dni, zwrot w ciągu miesiąca",
+        "N8": "pkt 4, 8: rozwiązanie za adaptację bez zgody, opóźnienie w płatności, nieuzupełnienie kaucji"
+      },
+      "niezgodnosci": [
+        {"punkt": 1, "zdanie": "Lokal jest własnością Wspólnoty Mieszkaniowej", "dlaczego": "Do Wspólnoty należy działka, na której stoi budynek (§ 1 ust. 2). Lokal wynajmuje Gmina Miasto Zakopane."},
+        {"punkt": 7, "zdanie": "kaucja ... która jest zaliczana na całość kaucji i może być zaspokojona roszczeniami Wynajmującego", "dlaczego": "Odwrócony sens: to wadium zalicza się na kaucję, a Wynajmujący zaspokaja swoje roszczenia z kaucji (§ 7 ust. 2–3)."}
+      ],
+      "uwagi": "Streszczenie kończy się na kaucji (§ 7). Łączenie 7 notatek zgubiło końcowe fragmenty: brak zakazu podnajmu (N2), zakazanych działalności (N3), braku zwrotu nakładów (N4), aktu notarialnego (N9) i kar (N10). Paragrafy w pkt 6 i 8 przesunięte (§ 6 ust. 2 zamiast ust. 6–7, § 7 ust. 5 zamiast ust. 4). Czas 984,7 s przy 8 zapytaniach, prawie 5 razy dłużej niż metoda 1."
+    },
+    {
+      "dokument": "regulamin_uslug_telekomunikacyjnych",
+      "metoda": 1,
+      "streszczenie": "streszczenia/Regulamin świadczenia Usług Telekom_metoda1.json",
+      "znalezione": {
+        "R1": "pkt 1: P4 Sp. z o.o. jako Operator (brak KRS, NIP, adresu)",
+        "R6": "pkt 2: termin płatności 14 dni od wystawienia rachunku",
+        "R10": "pkt 12: powiadomienie o zmianach regulaminu co najmniej miesiąc wcześniej"
+      },
+      "niezgodnosci": [
+        {"punkt": 4, "zdanie": "Abonent może wypowiedzieć umowę ... w terminie 30 dni od daty zawarcia umowy. W przypadku nieprzestrzegania tego terminu, umowa trwa na czas nieokreślony.", "dlaczego": "Okres wypowiedzenia wynosi 30 dni (§ 16 ust. 5), a umowa terminowa przechodzi na czas nieokreślony, jeśli Abonent nie zawiadomi Operatora 30 dni przed jej końcem (§ 16 ust. 1). Nie ma terminu liczonego od zawarcia umowy."},
+        {"punkt": 5, "zdanie": "Abonent może zostać zobowiązany do zapłaty kary umownej w wysokości 1/30 ...", "dlaczego": "Odwrócony sens: to Abonent może żądać od Operatora kary 1/30 za przerwy w usługach (§ 9 ust. 5–7)."},
+        {"punkt": 8, "zdanie": "Dostęp do tych danych jest ograniczony i może być udostępniany tylko zgodnie z obowiązującymi przepisami prawa", "dlaczego": "Dokument pozwala udostępniać dane współpracującym podmiotom, biurom informacji gospodarczej i firmom windykacyjnym (§ 17 ust. 3); takiego ograniczenia nie ma."},
+        {"punkt": 10, "zdanie": "z możliwością rozwiązania umowy przez Abonenta po upływie 30 dni od daty zawarcia umowy", "dlaczego": "Takiego warunku nie ma; obie strony mogą wypowiedzieć umowę z 30-dniowym okresem wypowiedzenia (§ 16 ust. 5)."}
+      ],
+      "uwagi": "Wejście kompletne (17473 tokenów przy kontekście 24576). Streszczenie jest ogólnikowe i bez numerów paragrafów, mimo że prompt o nie prosi. Kara 1/30 (R4) i 30-dniowe wypowiedzenie (R8) pojawiają się, ale z błędnym sensem, więc nie są liczone jako znalezione. Brak kaucji (R3), utraty karty SIM (R5), reklamacji (R7) i rozwiązania natychmiastowego (R9)."
+    },
+    {
+      "dokument": "regulamin_uslug_telekomunikacyjnych",
+      "metoda": 2,
+      "streszczenie": "streszczenia/Regulamin świadczenia Usług Telekom_metoda2.json",
+      "znalezione": {
+        "R2": "pkt 1: forma pisemna pod rygorem nieważności (aktywacja w 10 dni podana błędnie, brak odstąpienia konsumenta)",
+        "R3": "pkt 5, 7: przesłanki Kaucji, Limit Kredytowy, nieoprocentowany rachunek",
+        "R4": "pkt 11: kara 1/30 za przerwę ponad 24 h, wypłata w 14 dni od uznania reklamacji",
+        "R5": "pkt 10: ochrona karty SIM, pisemne potwierdzenie utraty w 5 Dni Roboczych",
+        "R8": "pkt 11, 14: wypowiedzenie w formie pisemnej, 30-dniowy okres wypowiedzenia"
+      },
+      "niezgodnosci": [
+        {"punkt": 3, "zdanie": "Umowa zawierana jest z osobą upoważnioną przez Operatora.", "dlaczego": "Osoba upoważniona zawiera umowę w imieniu Operatora (§ 3 ust. 3), a nie jest jej stroną."},
+        {"punkt": 3, "zdanie": "Umowa zostaje zawarta w czasie nie dłuższym niż 10 dni roboczych od dnia zawarcia.", "dlaczego": "10 Dni Roboczych to termin aktywacji usług od zawarcia umowy (§ 3 ust. 6); zdanie jest wewnętrznie sprzeczne."},
+        {"punkt": 12, "zdanie": "Operator nie ponosi odpowiedzialności za niewykonanie lub nienależyte wykonanie Usług Telekomunikacyjnych.", "dlaczego": "Odwrotnie: Operator ponosi taką odpowiedzialność, chyba że zachodzi siła wyższa lub wina Abonenta (§ 9 ust. 1)."},
+        {"punkt": 13, "zdanie": "Abonent ma prawo dostępu do swoich danych oraz możliwość ich poprawy lub usunięcia.", "dlaczego": "Dokument wymienia dostęp i poprawianie danych (§ 17 ust. 4); usunięcia nie ma."}
+      ],
+      "uwagi": "600 słów, 15 rozbudowanych punktów zamiast 10–12. Zakres usług powtórzony w pkt 2 i 6. Ostatni punkt urwany bez kropki – odpowiedź łącząca prawdopodobnie osiągnęła limit 1500 tokenów. Brak identyfikacji P4 (R1), terminu płatności 14 dni (R6), reklamacji (R7), rozwiązania natychmiastowego (R9) i zmian regulaminu (R10). Czas 1481,5 s przy 18 zapytaniach, prawie 5 razy dłużej niż metoda 1."
+    }
+  ]
+}

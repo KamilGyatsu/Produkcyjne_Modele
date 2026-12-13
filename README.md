@@ -45,6 +45,9 @@ Oba dokumenty są ogólnodostępne, napisane po polsku i mają 5–10 stron. Tek
 ├── dokumenty/            # dokumenty wejściowe (.txt)
 ├── wzorzec.json          # uzgodniona lista kluczowych zapisów dla każdego dokumentu
 ├── streszczanie.py       # implementacja metody 1 i metody 2
+├── streszczenia/        # wygenerowane streszczenia (.txt) i ich statystyki (.json)
+├── ocena.py              # liczy miary i zapisuje wyniki_N.csv
+├── ocena_reczna_1.json   # ręczna ocena streszczeń bazowych (znalezione zapisy, niezgodności)
 ├── wyniki_1.csv          # ocena streszczeń bazowych
 ├── wyniki_2.csv          # ocena po korektach promptów i długości fragmentów
 ├── raport.pdf            # raport końcowy z porównaniem metod
@@ -90,7 +93,9 @@ python streszczanie.py --dokument dokumenty/umowa_najmu.txt --metoda 2
 | Parametr | Wartość | Dlaczego |
 |---|---|---|
 | `model` | `qwen2.5:7b` | dobrze radzi sobie z językiem polskim i działa lokalnie |
-| `num_ctx` | `16384` | domyślny kontekst Ollamy obciąłby koniec 10-stronicowego dokumentu |
+| `num_ctx` | `24576` | domyślny kontekst obciąłby dokument; 16384 nie mieścił regulaminu (~17,5 tys. tokenów) |
+| `num_predict` / `max_tokens` | `1500` | limit długości odpowiedzi, żeby zapętlony model nie zapełnił całego kontekstu |
+| `repeat_penalty` | `1.1` | zniechęca model do powtarzania tych samych punktów |
 | `temperature` | `0` | powtarzalne wyniki i mniej dopowiadania faktów |
 
 Prompt wprost zabrania modelowi dodawania informacji spoza dokumentu oraz zmieniania kwot i terminów.
@@ -105,6 +110,14 @@ Prompt wprost zabrania modelowi dodawania informacji spoza dokumentu oraz zmieni
    - **niezgodności:** liczba zdań sprzecznych z oryginałem albo z niego niewynikających (cel: 0),
    - **długość:** liczba słów i znaków w końcowym streszczeniu.
 3. **Dwie rundy:** najpierw streszczenia bazowe (`wyniki_1.csv`), potem dwie korekty promptów i długości fragmentów (`wyniki_2.csv`).
+
+```bash
+python ocena.py --podpowiedz   # które kluczowe fakty występują w streszczeniach (pomoc przy ocenie)
+python ocena.py                # ocena_reczna_1.json -> wyniki_1.csv
+python ocena.py --ocena ocena_reczna_2.json --wyjscie wyniki_2.csv
+```
+
+Decyzję, czy zapis został znaleziony i czy zdanie jest niezgodne z dokumentem, podejmuje człowiek i wpisuje ją do `ocena_reczna_N.json`. Skrypt liczy z tego pokrycie, niezgodności, długość i powtórzenia.
 
 ## Wyniki
 
@@ -137,6 +150,6 @@ Wnioski i uzasadnienie wyboru lepszej metody są w pliku `raport.pdf`.
 
 | Ryzyko | Jak mu zapobiegamy |
 |---|---|
-| Ollama obetnie koniec długiego dokumentu | ustawiamy wprost `num_ctx = 16384` i sprawdzamy, czy model dostał cały tekst |
+| Ollama obetnie koniec długiego dokumentu | ustawiamy wprost `num_ctx = 24576` i sprawdzamy, czy model dostał cały tekst |
 | Model doda nieistniejące fakty albo zmieni kwoty i terminy | `temperature = 0`, prompt z zakazem dopowiadania, wybór odpowiedniego modelu |
 | Któraś osoba nie zdąży przed terminem | wspólne repozytorium i ten README, dzięki którym druga osoba może przejąć zadanie |
